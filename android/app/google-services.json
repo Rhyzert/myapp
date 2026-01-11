@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "730636856858",
+    "project_id": "injectprogresso",
+    "storage_bucket": "injectprogresso.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730636856858:android:ae7df2b1ed9725b203aba3",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQNPhyzRX9KF4pc5A7aR4atasPFAljtQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
